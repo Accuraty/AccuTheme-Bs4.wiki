@@ -81,14 +81,14 @@ In `_variables.scss` you will find `$headings-font-family: null;`, this means it
 So using headings as our example and assuming the design calls for an additional font, not already covered by your 2 or 3 main brand fonts, we add another $brand variable (in the same place as the others):
 
 ```
-$brand--font-family-headings: "Open Sans";   // see $headings-font-family below
+$brand-font-family-headings: "Open Sans";   // see $headings-font-family below
 ```
 
 The we just assign it instead of null:
 
 ```
 $headings-margin-bottom:      $spacer / 2;
-$headings-font-family:        $brand--font-family-headings;
+$headings-font-family:        $brand-font-family-headings;
 $headings-font-weight:        $font-weight-medium;
 $headings-line-height:        $line-height-tight;
 $headings-color:              null;
