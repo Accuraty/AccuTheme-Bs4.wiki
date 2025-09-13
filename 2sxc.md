@@ -1,3 +1,7 @@
+This info is outdated, please [use ACCU4 for these types of solutions and learning](https://www.accu4.com/2sxc/2SC-App-Starter/2sxc-Deduped-CSS-or-JS-File-Inclusion).
+
+***
+
 ## Quick reminders regarding Dnn+2sxc projects
 
 - The "Accu" folder in the 2sxc/Content directory is a [separate GitHub shared project](https://github.com/Accuraty/Accu-Content-app). So you should NOT be creating, editing, or moving anything to that folder as it will get overwritten or deleted when **Accu** gets updated. 
